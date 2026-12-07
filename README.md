@@ -33,6 +33,7 @@ Hands-on training for <b>AWS, HashiCorp, and GitHub</b> — practice exams, real
 
 | Top-Rated Course | ⭐ Rating | 👥 Students |
 | ---------------- | :------: | :---------: |
+| [AI Foundations for Technical Professionals](https://www.udemy.com/course/ai-foundations-for-tech-pros/?referralCode=C1AFFDA4897BDDEBF900) | 4.8 | 4,000+ |
 | [HashiCorp Certified: Terraform Associate 004 – Exam Prep](https://www.udemy.com/course/hashicorp-certified-terraform-associate-004/?referralCode=49F5B1DF49EB3C8347B5) | 4.8 | 9,000+ |
 | [HashiCorp Certified: Terraform Associate 004 – Practice Exams](https://www.udemy.com/course/terraform-associate-004-practice-exams/?referralCode=F29E81A432F845F9DE67) | 4.7 | 7,900+ |
 | [GitHub Copilot Certification – Practice Exams (GH-300)](https://www.udemy.com/course/copilot-certification-practice-exams/?referralCode=6FDA8F0D72347080D660) | 4.5 | 14,400+ |
@@ -52,6 +53,7 @@ Grouped by track and ordered as a learning path (Beginner → Certification → 
 | [HashiCorp Terraform: The Ultimate Beginner's Guide (with Labs)](https://www.udemy.com/course/terraform-for-beginners-with-labs/?referralCode=4624364AC12873F01ECC) | Beginner | 6,500+ |
 | ⭐ [HashiCorp Certified: Terraform Associate 004 – Exam Prep](https://www.udemy.com/course/hashicorp-certified-terraform-associate-004/?referralCode=49F5B1DF49EB3C8347B5) | Certification | 9,000+ |
 | [HashiCorp Certified: Terraform Associate 004 – Practice Exams](https://www.udemy.com/course/terraform-associate-004-practice-exams/?referralCode=F29E81A432F845F9DE67) | Certification | 7,900+ |
+| [Terraform Infra Engineer Professional 002 - Practice Exams](https://www.udemy.com/course/terraform-infrastructure-engineer-professional-practice-exam/?referralCode=ABFC611815AB06BAA26E) | 4.9 | 1000+ |
 | [HCP Terraform: A Crash Course for Beginners](https://www.udemy.com/course/hcp-terraform-crash-course/?referralCode=425E9647DE7EED5E52C7) | Beginner | ✨ New |
 | [GitHub Copilot: Use GenAI to Write Terraform for You!](https://www.udemy.com/course/githubcopilot/?referralCode=39253AB760C8FA3DC046) | Skill | 2,400+ |
 
@@ -95,11 +97,8 @@ Grouped by track and ordered as a learning path (Beginner → Certification → 
 | ------ | :---: | :---------: |
 | [Kubernetes and Cloud Native Associate (KCNA) – Practice Exams](https://www.udemy.com/course/kcna-exams/?referralCode=7FF3D0CDD38F049269A9) | Certification | 6,600+ |
 
-<p align="center">
-  <a href="https://btk.me/btk"><img src="https://img.shields.io/badge/%F0%9F%9A%80%20See%20All%20Courses%20%26%20Reviews-EC5252?style=for-the-badge" alt="See all courses and reviews"/></a>
-</p>
+📦 The hands-on lab code for these courses lives in this repo — see the [vault](https://github.com/btkrausen/hashicorp/tree/master/vault), [consul](https://github.com/btkrausen/hashicorp/tree/master/consul), [nomad](https://github.com/btkrausen/hashicorp/tree/master/nomad), and [packer](https://github.com/btkrausen/hashicorp/tree/master/packer) folders, plus the per-course Codespaces repos linked inside each course.
 
-📦 Hands-on lab code lives in the [hashicorp](https://github.com/btkrausen/hashicorp) and [aws](https://github.com/btkrausen/aws) repos, plus the per-course Codespaces repos linked inside each course.
 
 ---
 
